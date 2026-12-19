@@ -58,5 +58,6 @@ VAC-04 的換證是專案後端流程。先驗證 LIFF ID token，對應內部�
 
 本包的可編輯原稿目錄包含本次五張圖卡的雙版 SVG，使用 Noto Sans CJK TC 粗體。請將 README.md 與兩個版型資料夾同層放置，保留圖片相對路徑。
 
-AI Coach 益力康陳董 x CGM Coach 血糖教練  
-2026 AI to Agent | 2027 AI to AGI Agent
+益力康生技永續智能研究院
+AI Coach 益力康陳董 × CGM Coach 血糖教練
+2026 AI to Agent｜2027 AI to AGI Agent
